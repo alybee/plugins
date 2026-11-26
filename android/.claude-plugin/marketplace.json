@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "alybee-android",
+  "description": "Skills Android et Kotlin",
+  "owner": { "name": "Alison" },
+  "plugins": [
+    { "name": "ios-to-android", "source": { "source": "git-subdir", "url": "android/skills", "path": "migration/ios-to-android" } },
+    { "name": "navigation-3", "source": { "source": "git-subdir", "url": "android/skills", "path": "navigation/navigation-3" } },
+    { "name": "camerax", "source": { "source": "git-subdir", "url": "android/skills", "path": "camera/camerax" } },
+    { "name": "adaptive", "source": { "source": "git-subdir", "url": "android/skills", "path": "jetpack-compose/adaptive" } },
+    { "name": "edge-to-edge", "source": { "source": "git-subdir", "url": "android/skills", "path": "system/edge-to-edge" } },
+    { "name": "testing-setup", "source": { "source": "git-subdir", "url": "android/skills", "path": "testing/testing-setup" } },
+    {
+      "name": "compose-kotlin",
+      "source": { "source": "git-subdir", "url": "chrisbanes/skills", "path": "skills" },
+      "skills": [
+        "./compose-state-and-effects",
+        "./compose-component-design",
+        "./compose-performance",
+        "./compose-ui-testing-patterns",
+        "./kotlin-concurrency-and-flow",
+        "./kotlin-api-design"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "skill_name": "app-store-copy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the App Store description and promotional text for my app, in French and English. The project is at /Users/alison/Workspace/1_alybee/mine_app (read its docs and strings for the tone). Keep it fun, in the app's theme, clear and simple.",
+      "expected_output": "listing.md with FR and EN sections, each with promo text <=170 and description <=4000, western tone, no unshipped features, accurate privacy wording",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I need the App Store description + promo text in German and Spanish for Ploof, my pomodoro timer app. A sleepy cat naps on your screen while you focus and wakes up for breaks; you collect cat naps as a streak. Cozy, soft, a bit silly tone. Features: custom focus lengths, focus stats, Focus mode integration, Home Screen widget, dark mode, all data on device. We're free with an optional tip jar, an Android version is coming soon and honestly it's way better than Forest. App UI is only in English and German for now.",
+      "expected_output": "listing.md with DE and ES sections; no price/free, no Android, no Forest, ES copy states the UI languages",
+      "files": []
+    }
+  ]
+}
