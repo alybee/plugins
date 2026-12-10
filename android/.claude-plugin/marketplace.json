@@ -1,17 +1,49 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "alybee-android",
-  "description": "Skills Android et Kotlin",
   "owner": { "name": "Alison" },
+  "metadata": { "description": "Android and Kotlin skills" },
   "plugins": [
-    { "name": "ios-to-android", "source": { "source": "git-subdir", "url": "android/skills", "path": "migration/ios-to-android" } },
-    { "name": "navigation-3", "source": { "source": "git-subdir", "url": "android/skills", "path": "navigation/navigation-3" } },
-    { "name": "camerax", "source": { "source": "git-subdir", "url": "android/skills", "path": "camera/camerax" } },
-    { "name": "adaptive", "source": { "source": "git-subdir", "url": "android/skills", "path": "jetpack-compose/adaptive" } },
-    { "name": "edge-to-edge", "source": { "source": "git-subdir", "url": "android/skills", "path": "system/edge-to-edge" } },
-    { "name": "testing-setup", "source": { "source": "git-subdir", "url": "android/skills", "path": "testing/testing-setup" } },
+    {
+      "name": "ios-to-android",
+      "description": "Google — port features from an iOS/Swift codebase to Android.",
+      "tags": ["migration"],
+      "source": { "source": "git-subdir", "url": "android/skills", "path": "migration/ios-to-android" }
+    },
+    {
+      "name": "navigation-3",
+      "description": "Google — install or migrate to Jetpack Navigation 3: deep links, multiple back stacks, scenes.",
+      "tags": ["navigation"],
+      "source": { "source": "git-subdir", "url": "android/skills", "path": "navigation/navigation-3" }
+    },
+    {
+      "name": "camerax",
+      "description": "Google — camera features with CameraX, including recording lifecycles.",
+      "tags": ["camera"],
+      "source": { "source": "git-subdir", "url": "android/skills", "path": "camera/camerax" }
+    },
+    {
+      "name": "adaptive",
+      "description": "Google — adapt the UI to phones, tablets, foldables, desktop, TV and Auto.",
+      "tags": ["layout"],
+      "source": { "source": "git-subdir", "url": "android/skills", "path": "jetpack-compose/adaptive" }
+    },
+    {
+      "name": "edge-to-edge",
+      "description": "Google — adaptive edge-to-edge in Compose, and fixes for components under system bars.",
+      "tags": ["layout"],
+      "source": { "source": "git-subdir", "url": "android/skills", "path": "system/edge-to-edge" }
+    },
+    {
+      "name": "testing-setup",
+      "description": "Google — testing strategy and setup: libraries, infrastructure, unit and UI test harnesses.",
+      "tags": ["testing"],
+      "source": { "source": "git-subdir", "url": "android/skills", "path": "testing/testing-setup" }
+    },
     {
       "name": "compose-kotlin",
+      "description": "Chris Banes — 6 picked skills: Compose state, components, performance, UI tests; Kotlin flow, API design. The repo has 22: the skills list filters them.",
+      "tags": ["compose", "kotlin"],
       "source": { "source": "git-subdir", "url": "chrisbanes/skills", "path": "skills" },
       "skills": [
         "./compose-state-and-effects",

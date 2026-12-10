@@ -1,11 +1,31 @@
 {
-	"$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-    "name": "alybee-ios",
-    "owner": { "name": "Alison" },
-	"plugins": [
-		{ "name": "ios", "source": "./" },
-    	{ "name": "swiftui-expert", "source": { "source": "github", "repo": "AvdLee/SwiftUI-Agent-Skill" } },
-    	{ "name": "swift-testing-expert", "source": { "source": "github", "repo": "AvdLee/Swift-Testing-Agent-Skill" } },
-    	{ "name": "swift-concurrency", "source": { "source": "github", "repo": "AvdLee/Swift-Concurrency-Agent-Skill" } }
-    ]
-} 
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "alybee-ios",
+  "owner": { "name": "Alison" },
+  "plugins": [
+    {
+      "name": "ios",
+      "description": "My skills: App Store copy & screenshots, SwiftUI accessibility, iPhone Duo / iPad layout. Enable on every iOS app.",
+      "tags": ["app-store", "accessibility", "layout"],
+      "source": "./"
+    },
+    {
+      "name": "swiftui-expert",
+      "description": "AvdLee — SwiftUI state, composition, performance, Liquid Glass. Overlaps Apple's swiftui-specialist: on trial, compare before keeping both.",
+      "tags": ["swiftui"],
+      "source": { "source": "github", "repo": "AvdLee/SwiftUI-Agent-Skill" }
+    },
+    {
+      "name": "swift-testing-expert",
+      "description": "AvdLee — Swift Testing: #expect/#require, traits, parameterized tests, XCTest migration.",
+      "tags": ["testing"],
+      "source": { "source": "github", "repo": "AvdLee/Swift-Testing-Agent-Skill" }
+    },
+    {
+      "name": "swift-concurrency",
+      "description": "AvdLee — async/await, actors, Sendable, Swift 6 migration.",
+      "tags": ["concurrency"],
+      "source": { "source": "github", "repo": "AvdLee/Swift-Concurrency-Agent-Skill" }
+    }
+  ]
+}
