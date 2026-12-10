@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "alybee-web",
+  "owner": { "name": "Alison" },
+  "plugins": [
+    {
+      "name": "astro",
+      "description": "My skill: Astro 7 static, zero-JS, accessibility-first sites. Enable on every Astro project.",
+      "tags": ["astro"],
+      "source": "./astro"
+    },
+    {
+      "name": "impeccable",
+      "description": "Polish & audit an existing front. Default choice for sites with a strong visual identity. Don't enable with hallmark.",
+      "tags": ["design"],
+      "source": { "source": "git-subdir", "url": "pbakaus/impeccable", "path": "plugin", "ref": "skill-v4.13.2" }
+    },
+    {
+      "name": "hallmark",
+      "description": "Build pages from 50 themes, or 'custom'. For new sites WITHOUT a visual identity. Don't enable with impeccable. Untested: check it shows 1 skill.",
+      "tags": ["design"],
+      "source": { "source": "git-subdir", "url": "nutlope/hallmark", "path": "skills" }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+	"$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+	"name": "astro", 
+    "description": "Astro skills and agents",
+    "version": "1.0.0",
+    "author": { "name": "Alison" }
+} 
